@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#faf7ef" />
+    <link rel="canonical" href="https://zh1peng.github.io/DraftN/" />
+    <meta property="og:title" content="Draft[n] · 第 N 稿" />
+    <meta property="og:description" content="本地 Markdown 论文编辑器。在一篇文稿里写作、排版、批注。" />
+    <meta property="og:image" content="https://zh1peng.github.io/DraftN/crane.webp" />
+    <meta property="og:url" content="https://zh1peng.github.io/DraftN/" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Draft[n] · 第 N 稿 — 本地 Markdown 论文编辑器</title>
+    <meta
+      name="description"
+      content="在本地 Markdown 文件里写论文、排公式、做批注。使用自己选择的 AI 模型，逐条审阅并决定修改。"
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="preload" as="image" href="crane.webp" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body id="top">
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+      <symbol id="book" viewBox="0 0 24 24">
+        <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" />
+      </symbol>
+      <symbol id="win" viewBox="0 0 24 24">
+        <path stroke="none" fill="currentColor" d="M2 2h9v9H2zM13 2h9v9h-9zM2 13h9v9H2zM13 13h9v9h-9z" />
+      </symbol>
+      <symbol id="play" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path fill="currentColor" stroke="none" d="M10 7.5 17 12l-7 4.5z" />
+      </symbol>
+      <symbol id="pen" viewBox="0 0 24 24">
+        <path d="m14 5 5 5M4 20l5.5-1.5 11-11a3.6 3.6 0 0 0-5-5l-11 11L3 21Zm0 0 4-4M14 21h7" />
+      </symbol>
+      <symbol id="math" viewBox="0 0 24 24"><path d="M19 6V4H5l8 8-8 8h14v-2" /></symbol>
+      <symbol id="comment" viewBox="0 0 24 24">
+        <path
+          d="M21 14a3 3 0 0 1-3 3h-7l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h13a3 3 0 0 1 3 3ZM7 8h9m-9 4h5"
+        />
+      </symbol>
+      <symbol id="spark" viewBox="0 0 24 24">
+        <path d="M10 4c1 7 2 8 9 9-7 1-8 2-9 9-1-7-2-8-9-9 7-1 8-2 9-9ZM19 1v6m-3-3h6" />
+      </symbol>
+      <symbol id="zoom" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" /></symbol>
+      <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" /></symbol>
+      <symbol id="tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" /></symbol>
+      <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18" /></symbol>
+    </svg>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#top" aria-label="Draft[n] 首页"
+          ><img src="mark.svg" width="34" height="34" alt="" />Draft<span>[<i>n</i>]</span></a
+        >
+        <nav id="nav" aria-label="主导航">
+          <a href="#features">功能预览</a><a href="#try">试改一句</a><a href="#faq">常见问题</a>
+        </nav>
+        <div class="utilities">
+          <a class="guide" href="https://github.com/zh1peng/DraftN/blob/main/docs/guide.md"
+            ><svg><use href="#book" /></svg>使用指南</a
+          >
+          <button class="hamburger" aria-label="展开导航" aria-expanded="false" aria-controls="nav">
+            <svg><use href="#menu" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap">
+          <div class="eyebrow">本地 Markdown 论文编辑器</div>
+          <h1>从初稿，<br />到第 <em>n</em> 稿<span>。</span></h1>
+          <p>在一篇文稿里写作、排版、批注。<br />让 AI 提建议，由你逐条定稿。</p>
+          <div class="actions">
+            <button class="primary" data-download>
+              <svg><use href="#win" /></svg>下载 Windows 版
+            </button>
+            <a class="secondary" href="#try"
+              ><svg><use href="#play" /></svg>试改一句</a
+            >
+          </div>
+          <div class="version">v1.2.0 <b>·</b> Windows x64 <b>·</b> 支持离线写作</div>
+        </div>
+      </section>
+      <section id="features" class="showcase wrap" aria-label="功能预览">
+        <div class="tabs" role="tablist" aria-label="选择编辑器界面">
+          <button id="t1" role="tab" aria-controls="preview" aria-selected="true" data-file="writing">
+            <svg><use href="#pen" /></svg>正文排版
+          </button>
+          <button
+            id="t2"
+            role="tab"
+            aria-controls="preview"
+            aria-selected="false"
+            tabindex="-1"
+            data-file="formula"
+          >
+            <svg><use href="#math" /></svg>公式表格
+          </button>
+          <button
+            id="t3"
+            role="tab"
+            aria-controls="preview"
+            aria-selected="false"
+            tabindex="-1"
+            data-file="comments"
+          >
+            <svg><use href="#comment" /></svg>页边批注
+          </button>
+          <button
+            id="t4"
+            role="tab"
+            aria-controls="preview"
+            aria-selected="false"
+            tabindex="-1"
+            data-file="polish"
+          >
+            <svg><use href="#spark" /></svg>AI 润色
+          </button>
+        </div>
+        <div id="preview" role="tabpanel" aria-labelledby="t1">
+          <button class="screen" aria-label="放大查看编辑器截图">
+            <img src="writing.png" width="1240" height="840" alt="正文排版 · 编辑器实拍" /><span
+              ><svg><use href="#zoom" /></svg
+            ></span>
+          </button>
+          <p aria-live="polite">直接在排好版的正文上写作。点击顶部文件名，即可按章节跳转。</p>
+        </div>
+      </section>
+      <section id="try" class="demo">
+        <div class="wrap">
+          <div class="intro">
+            <div class="eyebrow">交互示例</div>
+            <h2>一句话，<br />改到你满意。</h2>
+            <p>这项研究允许参与者自己选择观看次数。两组有差异，能说明重看带来了更好的记忆吗？</p>
+            <p class="small">试着改写这句话。示例在本页运行，不调用模型。</p>
+          </div>
+          <article class="paper">
+            <div class="chapter"><span>讨论</span>电影重看与记忆提取</div>
+            <p id="sentence">研究发现，<mark>重看电影让参与者记住了更多细节。</mark></p>
+            <div id="suggestion">
+              <h3>
+                <svg><use href="#spark" /></svg>审阅建议
+              </h3>
+              <p id="rewrite">重看组记住了更多细节。</p>
+              <p id="why">参与者自行分组，建议描述组间差异，避免推断因果。</p>
+              <div class="choices">
+                <button id="accept" class="primary">
+                  <svg><use href="#tick" /></svg>接受
+                </button>
+                <button id="ignore">忽略</button><button id="another">换一个</button>
+              </div>
+            </div>
+            <div id="result" hidden><span></span><button id="undo">撤销</button></div>
+            <span id="status" class="sr" role="status"></span>
+          </article>
+        </div>
+      </section>
+      <section id="faq" class="wrap questions">
+        <h2>常见问题</h2>
+        <div>
+          <details>
+            <summary>没有 API Key，也可以写论文吗？</summary>
+            <p>
+              可以。写作、公式和图片排版、表格编辑、批注和保存都能离线完成。使用 AI
+              功能时，在设置里添加自己的服务和密钥，手动选择模型。
+            </p>
+          </details>
+          <details>
+            <summary>模型能看到我的哪些内容？</summary>
+            <p>
+              写作和选中文字不会触发
+              AI。发送前可核对范围，选择仅选区、包含邻段或全文，另选参考资料。对话可能附带历史消息。支持
+              Qwen、Kimi、OpenAI、Gemini 和自定义兼容服务，费用和数据处理规则由所选服务决定。
+            </p>
+          </details>
+          <details>
+            <summary>如何交付一份不带批注的论文？</summary>
+            <p>
+              保存后，复制 Markdown
+              文件和它引用的图片目录即可。批注、对话和待审建议单独保存。分享整个项目文件夹时请检查其中的
+              .draftn 目录，里面可能含有审阅记录。
+            </p>
+          </details>
+          <details>
+            <summary>支持哪些系统？怎么下载？</summary>
+            <p>
+              当前提供 Windows x64 版，需安装 WebView2。可以直接下载<a
+                href="https://github.com/zh1peng/DraftN/releases/latest"
+                >免安装包或安装包</a
+              >。程序尚未签名，Windows 可能提示发布者未知。暂无 macOS 版本。
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a class="brand" href="#top"
+          ><img src="mark.svg" width="28" height="28" alt="" />Draft<span>[<i>n</i>]</span></a
+        >
+        <a href="https://github.com/zh1peng/DraftN">GitHub</a>
+        <a href="https://github.com/zh1peng/DraftN/releases">版本记录</a>
+        <button data-download>下载</button>
+      </div>
+    </footer>
+    <dialog id="downloads" aria-labelledby="download-title">
+      <button class="close" aria-label="关闭下载窗口">
+        <svg><use href="#cross" /></svg>
+      </button>
+      <h2 id="download-title">下载 Draft[n]</h2>
+      <p>Windows x64 · v1.2.0 · 需 WebView2</p>
+      <div class="packages">
+        <a
+          class="primary"
+          href="https://github.com/zh1peng/DraftN/releases/download/v1.2.0/DraftN_1.2.0_x64-portable.zip"
+          >免安装包 · 含示例<span>ZIP</span></a
+        >
+        <a
+          class="secondary"
+          href="https://github.com/zh1peng/DraftN/releases/download/v1.2.0/DraftN_1.2.0_x64-setup.exe"
+          >安装到当前用户<span>EXE</span></a
+        >
+      </div>
+      <p>
+        程序未签名，Windows 可能提示发布者未知。可在<a
+          href="https://github.com/zh1peng/DraftN/releases/tag/v1.2.0"
+          >发布页</a
+        >核对 SHA-256。
+      </p>
+    </dialog>
+    <dialog id="viewer" aria-label="编辑器截图">
+      <button class="close" aria-label="关闭大图">
+        <svg><use href="#cross" /></svg></button
+      ><img alt="" />
+    </dialog>
+  </body>
+</html>

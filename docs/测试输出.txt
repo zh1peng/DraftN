@@ -1,0 +1,97 @@
+Draft[n] · Windows x64 · 2026-12-27
+
+npm test
+
+> draftn@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 .
+
+
+ Test Files  3 passed (3)
+      Tests  34 passed (34)
+   Start at  22:06:22
+   Duration  253ms (import 43%, transform 30%, tests 24%, worker 2%)
+
+
+cargo test --locked / cargo build --locked / npm run test:desktop
+    Finished `test` profile [unoptimized] target(s) in 0.33s
+     Running unittests src\main.rs (src-tauri\target\debug\build\draftn/eedc2378b945425b\out\draftn-eedc2378b945425b.exe)
+
+running 7 tests
+test model::tests::tool_scope ... ok
+test model::tests::endpoint_and_vault_separation ... ok
+test model::tests::stream_ends_explicitly ... ok
+test storage::tests::preserves_bom_and_refuses_external_changes ... ok
+test storage::tests::pasted_and_same_named_drops_survive_moving_the_manuscript ... ok
+test storage::tests::failed_writes_preserve_the_document_and_previous_review ... ok
+test storage::tests::storage_is_scoped ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+    Finished `dev` profile [unoptimized] target(s) in 0.25s
+
+> draftn@1.0.0 test:desktop
+> node tests/windows.mjs
+
+PASS  T02/T17: byte-preserving table and math edits, BOM, CRLF, front matter, footnotes
+PASS  T01/T19: WebView2 composition, undo, redo, kill process, relaunch, restore and explicit save
+PASS  T03/T05: second repeated phrase, reload, no requests while editing
+PASS  T11/T15: model discovery, probe without manuscript, profile survives reload
+PASS  T05/T06: selected text only, review, accept, undo, alternate and ignore
+PASS  T04/T09: reply cancellation, reply history, revision, resolve and reopen
+PASS  T10/T11: picker guards, blank chat isolation, streaming, chat draft
+PASS  T08/T13/T14: invalid ranges, rate limiting, malformed and late responses
+PASS  T12: concurrent disk edit preserved
+PASS  T09/T10/T14: scoped tool retrieval, rejection of invalid indices, checked note
+PASS  T15: relaunch, four simulated services, credential isolation, discovery, cancellation, failure and manual fallback
+PASS  T11/T16/T20: manual model selection, new chat and English response preference
+PASS  T03/T06: discarding an accepted edit restores the saved suggestion
+PASS  T04/T20: lost thread, history, reattach without losing original, English thread reply
+PASS  T07: long manuscript, interrupted batch, retry and delayed response excluded
+Windows smoke tests passed.
+
+cargo clippy --locked --all-targets -- -D warnings
+    Finished `dev` profile [unoptimized] target(s) in 24.09s
+
+npm run release
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 327ms
+   Compiling draftn v1.0.0 (.\src-tauri)
+    Finished `release` profile [optimized] target(s) in 23.59s
+       Built application at: .\src-tauri\target\release\draftn.exe
+        Info Patching .\src-tauri\target\release\draftn.exe with bundle type information: nsis
+        Info Target: x64
+     Running makensis to produce .\src-tauri\target\release\bundle\nsis\DraftN_1.0.0_x64-setup.exe
+    Finished 1 bundle at:
+        .\src-tauri\target\release\bundle\nsis\DraftN_1.0.0_x64-setup.exe (4.67 MiB)
+
+
+7-Zip · NSIS
+Embedded Stub Size = 54272
+SubType = NSIS-3 Unicode
+
+Everything is Ok
+
+Files: 8
+Size:       14064002
+Compressed: 4892965
+
+Standalone and extracted installer binary · WebView2
+release/DraftN.exe http://tauri.localhost/ 681ms WebView ready Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0
+PASS UTF-8 edit/save, Find, KaTeX, table, settings, chat, source, zero page errors
+webview errors []
+.qa/payload/draftn.exe http://tauri.localhost/ 627ms WebView ready Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0
+PASS UTF-8 edit/save, Find, KaTeX, table, settings, chat, source, zero page errors
+webview errors []
+
+SHA-256
+debcd8f740499030dd2903c1ea2fc551ad7eefe204d7c4dab3b6e933ae7915dd  DraftN.exe
+002ff205b009021ad3f871b679d258704588a49187ecae2f7b19bcef41e1919c  DraftN_1.0.0_x64-setup.exe
+8d253f07e67ebe954fa95d15eb0dc6732677e327c9ab36825c086d51e6361760  DraftN_1.0.0_x64-portable.zip

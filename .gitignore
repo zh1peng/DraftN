@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.tools/
+.qa/
+.draftn/
+src-tauri/target/
+src-tauri/gen/
+*.log
+release/
+*.local
+*.tsbuildinfo
+.env*

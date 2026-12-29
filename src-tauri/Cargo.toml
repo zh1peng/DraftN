@@ -1,0 +1,32 @@
+[package]
+name = "draftn"
+version = "1.2.0"
+edition = "2021"
+description = "Draft[n] 本地论文编辑器"
+authors = ["DraftN"]
+license = "MIT"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.37", features = ["bundled"] }
+rfd = "0.15"
+base64 = "0.22"
+calamine = { version = "0.31", default-features = false }
+sha2 = "0.10"
+tempfile = "3"
+uuid = { version = "1", features = ["v4"] }
+reqwest = { version = "0.12", default-features = false, features = ["native-tls", "json", "stream"] }
+tokio = { version = "1", features = ["macros", "sync"] }
+windows-sys = { version = "0.61", features = ["Win32_Security_Credentials", "Win32_Foundation"] }
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+strip = true
+codegen-units = 8

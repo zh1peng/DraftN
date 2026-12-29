@@ -1,0 +1,188 @@
+﻿Draft[n] 1.2.0  ·  Windows x64  ·  2026-12-28
+
+> npm test
+
+> draftn@1.2.0 test
+> vitest run
+
+
+ RUN  v5.1.2 .
+
+
+ Test Files  5 passed (5)
+      Tests  83 passed (83)
+   Start at  12:33:13
+   Duration  520ms (import 51%, transform 33%, tests 14%, worker 2%)
+
+
+> npm run build
+
+> draftn@1.2.0 build
+> tsc && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 2306 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/assets/mark-BGR0u31y.svg                             0.39 kB │ gzip:   0.28 kB
+dist/index.html                                           0.48 kB │ gzip:   0.33 kB
+dist/assets/KaTeX_Size3-Regular-CTq5MqoE.woff             4.42 kB
+dist/assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2            4.92 kB
+dist/assets/KaTeX_Size2-Regular-Dy4dx90m.woff2            5.20 kB
+dist/assets/KaTeX_Size1-Regular-mCD8mA8B.woff2            5.46 kB
+dist/assets/KaTeX_Size4-Regular-BF-4gkZK.woff             5.98 kB
+dist/assets/KaTeX_Size2-Regular-oD1tc_U0.woff             6.18 kB
+dist/assets/KaTeX_Size1-Regular-C195tn64.woff             6.49 kB
+dist/assets/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2      6.90 kB
+dist/assets/KaTeX_Caligraphic-Bold-Dq_IR9rO.woff2         6.91 kB
+dist/assets/KaTeX_Size3-Regular-DgpXs0kz.ttf              7.58 kB
+dist/assets/KaTeX_Caligraphic-Regular-CTRA-rTL.woff       7.65 kB
+dist/assets/KaTeX_Caligraphic-Bold-BEiXGLvX.woff          7.71 kB
+dist/assets/KaTeX_Script-Regular-D3wIWfF6.woff2           9.64 kB
+dist/assets/KaTeX_SansSerif-Regular-DDBCnlJ7.woff2       10.34 kB
+dist/assets/KaTeX_Size4-Regular-DWFBv043.ttf             10.36 kB
+dist/assets/KaTeX_Script-Regular-D5yQViql.woff           10.58 kB
+dist/assets/KaTeX_Fraktur-Regular-CTYiF6lA.woff2         11.31 kB
+dist/assets/KaTeX_Fraktur-Bold-CL6g_b3V.woff2            11.34 kB
+dist/assets/KaTeX_Size2-Regular-B7gKUWhC.ttf             11.50 kB
+dist/assets/KaTeX_SansSerif-Italic-C3H0VqGB.woff2        12.02 kB
+dist/assets/KaTeX_SansSerif-Bold-D1sUS0GD.woff2          12.21 kB
+dist/assets/KaTeX_Size1-Regular-Dbsnue_I.ttf             12.22 kB
+dist/assets/KaTeX_SansSerif-Regular-CS6fqUqJ.woff        12.31 kB
+dist/assets/KaTeX_Caligraphic-Regular-wX97UBjC.ttf       12.34 kB
+dist/assets/KaTeX_Caligraphic-Bold-ATXxdsX0.ttf          12.36 kB
+dist/assets/KaTeX_Fraktur-Regular-Dxdc4cR9.woff          13.20 kB
+dist/assets/KaTeX_Fraktur-Bold-BsDP51OF.woff             13.29 kB
+dist/assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2      13.56 kB
+dist/assets/KaTeX_SansSerif-Italic-DN2j7dab.woff         14.11 kB
+dist/assets/KaTeX_SansSerif-Bold-DbIhKOiC.woff           14.40 kB
+dist/assets/KaTeX_Typewriter-Regular-C0xS9mPB.woff       16.02 kB
+dist/assets/KaTeX_Math-BoldItalic-CZnvNsCZ.woff2         16.40 kB
+dist/assets/KaTeX_Math-Italic-t53AETM-.woff2             16.44 kB
+dist/assets/KaTeX_Script-Regular-C5JkGWo-.ttf            16.64 kB
+dist/assets/KaTeX_Main-BoldItalic-DxDJ3AOS.woff2         16.78 kB
+dist/assets/KaTeX_Main-Italic-NWA7e6Wa.woff2             16.98 kB
+dist/assets/KaTeX_Math-BoldItalic-iY-2wyZ7.woff          18.66 kB
+dist/assets/KaTeX_Math-Italic-DA0__PXp.woff              18.74 kB
+dist/assets/KaTeX_Main-BoldItalic-SpSLRI95.woff          19.41 kB
+dist/assets/KaTeX_SansSerif-Regular-BNo7hRIc.ttf         19.43 kB
+dist/assets/KaTeX_Fraktur-Regular-CB_wures.ttf           19.57 kB
+dist/assets/KaTeX_Fraktur-Bold-BdnERNNW.ttf              19.58 kB
+dist/assets/KaTeX_Main-Italic-BMLOBm91.woff              19.67 kB
+dist/assets/KaTeX_SansSerif-Italic-YYjJ1zSn.ttf          22.36 kB
+dist/assets/KaTeX_SansSerif-Bold-CFMepnvq.ttf            24.50 kB
+dist/assets/KaTeX_Main-Bold-Cx986IdX.woff2               25.32 kB
+dist/assets/KaTeX_Main-Regular-B22Nviop.woff2            26.27 kB
+dist/assets/KaTeX_Typewriter-Regular-D3Ib7_Hf.ttf        27.55 kB
+dist/assets/KaTeX_AMS-Regular-BQhdFMY1.woff2             28.07 kB
+dist/assets/KaTeX_Main-Bold-Jm3AIy58.woff                29.91 kB
+dist/assets/KaTeX_Main-Regular-Dr94JaBh.woff             30.77 kB
+dist/assets/KaTeX_Math-BoldItalic-B3XSjfu4.ttf           31.19 kB
+dist/assets/KaTeX_Math-Italic-flOr_0UB.ttf               31.30 kB
+dist/assets/KaTeX_Main-BoldItalic-DzxPMmG6.ttf           32.96 kB
+dist/assets/KaTeX_AMS-Regular-DMm9YOAa.woff              33.51 kB
+dist/assets/KaTeX_Main-Italic-3WenGoN9.ttf               33.58 kB
+dist/assets/KaTeX_Main-Bold-waoOVXN0.ttf                 51.33 kB
+dist/assets/KaTeX_Main-Regular-ypZvNtVU.ttf              53.58 kB
+dist/assets/KaTeX_AMS-Regular-DRggAlZN.ttf               63.63 kB
+dist/assets/pdf.worker.min-CIqJB0yW.mjs               1,271.91 kB
+dist/assets/index-D1fleg4q.css                           52.23 kB │ gzip:  14.59 kB
+dist/assets/pdf.worker.min-UqOn5EDC.js                    0.06 kB │ gzip:   0.08 kB
+dist/assets/pdf-DMamtlx1.js                             443.91 kB │ gzip: 133.28 kB
+dist/assets/index-B7G4nSl0.js                         1,032.02 kB │ gzip: 325.90 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 2.79s
+
+> cargo fmt --manifest-path src-tauri/Cargo.toml --check
+
+> cargo clippy --locked --offline --manifest-path src-tauri/Cargo.toml --all-targets -- -D warnings
+    Finished `dev` profile [unoptimized] target(s) in 0.90s
+
+> cargo test --locked --offline --manifest-path src-tauri/Cargo.toml
+    Finished `test` profile [unoptimized] target(s) in 0.39s
+     Running unittests src\main.rs (src-tauri\target\debug\build\draftn/e3834558f6e98c51\out\draftn-e3834558f6e98c51.exe)
+
+running 12 tests
+test model::tests::tool_scope ... ok
+test model::tests::endpoint_and_vault_separation ... ok
+test model::tests::stream_ends_explicitly ... ok
+test storage::xtests::preserves_worksheet_origin_and_gaps ... ok
+test storage::xtests::reads_excel_coordinates_from_a_real_workbook_and_respects_the_cell_budget ... ok
+test storage::tests::preserves_bom_and_refuses_external_changes ... ok
+test storage::tests::only_one_writer_can_replace_a_given_disk_version ... ok
+test storage::tests::pasted_and_same_named_drops_survive_moving_the_manuscript ... ok
+test storage::tests::failed_writes_preserve_the_document_and_previous_review ... ok
+test storage::tests::storage_is_scoped ... ok
+test storage::tests::simultaneous_reviews_must_match_the_snapshot_the_editor_read ... ok
+test storage::tests::recovery_claim_and_discard_are_atomic_across_windows ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.32s
+
+
+> cargo build --locked --offline --manifest-path src-tauri/Cargo.toml
+    Finished `dev` profile [unoptimized] target(s) in 0.32s
+
+> npm run test:desktop
+
+> draftn@1.2.0 test:desktop
+> node tests/windows.mjs
+
+PASS  R02: quoted and ordinary tables preserve cleared and retyped edge cells on disk and on restart
+PASS  R04: simultaneous writers produce one saved file and one recoverable conflicting draft
+PASS  R04: closing a passive window preserves review, concurrent replies survive both windows
+PASS  R03: two interrupted recoveries cannot acknowledge an unresolved disk version
+PASS  R01: chat and annotation shortcuts preserve the document in both views
+PASS  R13: heading level applies to the whole line, section picker navigates, single undo restores text
+PASS  R11: example, keyboard and mouse notes, regroup on wrap, compact menus and settings at 720x490
+PASS  T02/T17: byte-preserving table and math edits, BOM, CRLF, front matter, footnotes
+PASS  T01/T19: WebView2 composition, undo, redo, kill process, relaunch, restore and explicit save
+PASS  T03/T05: second repeated phrase, reload, no requests while editing
+PASS  T11/T15: model discovery, probe without manuscript, profile survives reload
+PASS  T05/T06: selected text only, review, accept, undo, alternate and ignore
+PASS  R09: alternatives keep the author request and link back to the original discussion
+PASS  T04/T09: reply cancellation, reply history, revision, resolve and reopen
+PASS  R07: unsent annotations, replies and questions survive lookup, dismissal and conversation changes
+PASS  T10/T11: picker guards, blank chat isolation, streaming, chat draft
+PASS  R06: retry belongs to the failed chat and requires review of the original selection and sources
+PASS  R15: menus focus the current option, arrows move, Enter selects, Escape returns to trigger
+PASS  R14: no automatic upload, missing or equation-only selection blocks polishing until a valid scope is chosen
+PASS  R12: three similarly named workbooks fit the narrow composer, name previews and only X removes
+PASS  R10: streaming pauses autoscroll while reading and follows after returning to the bottom
+PASS  T08/T13/T14: invalid ranges, rate limiting, malformed and late responses
+PASS  T12: concurrent disk edit preserved
+PASS  T09/T10/T14: scoped tool retrieval, rejection of invalid indices, checked note
+PASS  T15: relaunch, four simulated services, credential isolation, discovery, cancellation, failure and manual fallback
+PASS  T11/T16/T20: manual model selection, new chat and English response preference
+PASS  T03/T06: discarding an accepted edit restores the saved suggestion
+PASS  T04/T20: lost thread, history, reattach without losing original, English thread reply
+PASS  T07: long manuscript, interrupted batch, retry and delayed response excluded
+PASS  R08: continue to C and D after ignoring B and accepting C, undo reopens C
+Windows smoke tests passed.
+Validation complete.
+
+> npm run release -- --ci (bundle output)
+    Finished `release` profile [optimized] target(s) in 52.93s
+       Built application at: .\src-tauri\target\release\draftn.exe
+        Info Patching .\src-tauri\target\release\draftn.exe with bundle type information: nsis
+        Info Target: x64
+     Running makensis to produce .\src-tauri\target\release\bundle\nsis\DraftN_1.2.0_x64-setup.exe
+    Finished 1 bundle at:
+        .\src-tauri\target\release\bundle\nsis\DraftN_1.2.0_x64-setup.exe (4.68 MiB)
+
+Release binaries / extracted portable and NSIS payloads
+PASS portable 1.2.0: WebView, outline, math edit, scope hotkeys, focus, source, table, save, exact disk comparison and close
+PASS portable 1.2.0: reopen correct cells, sample only on blank manuscript, discard leaves existing file unchanged
+PASS installer 1.2.0: WebView, outline, math edit, scope hotkeys, focus, source, table, save, exact disk comparison and close
+PASS installer 1.2.0: reopen correct cells, sample only on blank manuscript, discard leaves existing file unchanged
+PASS standalone 1.2.0: local Chinese image path, natural size, inline source, source switch, 50 sections End/Home navigation, image reload, file unchanged
+
+SHA-256
+8ce80a08f1c624692f15ad5b96e94d7bf64e03c36158923af84ffaf0d01e40b6  DraftN.exe
+4077aa551466fd930efe51c394ebbe8b9958f9035800053d0fce472764958aa7  DraftN_1.2.0_x64-setup.exe
+d864a9ede2d85ee70fce6a1e16f2af15156dc56981a9b4777c0b4bbd4fd366be  DraftN_1.2.0_x64-portable.zip
