@@ -12,11 +12,11 @@
 
 ## 下载与试写
 
-**Windows x64**　·　[免安装包与示例](https://github.com/zh1peng/DraftN/releases/download/v1.2.0/DraftN_1.2.0_x64-portable.zip)　·　[安装包](https://github.com/zh1peng/DraftN/releases/download/v1.2.0/DraftN_1.2.0_x64-setup.exe)　·　[独立 EXE](https://github.com/zh1peng/DraftN/releases/download/v1.2.0/DraftN.exe)　·　[校验值](https://github.com/zh1peng/DraftN/releases/download/v1.2.0/SHA256SUMS.txt)
+**Windows x64**　·　[免安装包与示例](https://github.com/zh1peng/DraftN/releases/download/v1.2.1/DraftN_1.2.1_x64-portable.zip)　·　[安装包](https://github.com/zh1peng/DraftN/releases/download/v1.2.1/DraftN_1.2.1_x64-setup.exe)　·　[独立 EXE](https://github.com/zh1peng/DraftN/releases/download/v1.2.1/DraftN.exe)　·　[校验值](https://github.com/zh1peng/DraftN/releases/download/v1.2.1/SHA256SUMS.txt)
 
-首次使用建议下载免安装包。解压后打开 `DraftN.exe`，点击 **试写示例**，或按 `Ctrl+O` 打开自己的论文。写作、批注和保存均可离线完成，无需 API Key。
+想从文件右键菜单打开稿件，请选择安装包。免安装版可直接试用。解压后打开 `DraftN.exe`，点击 **试写示例**，或按 `Ctrl+O` 打开自己的论文。写作、批注和保存均可离线完成，无需 API Key。
 
-> 当前下载版本为 **1.2.0**，需要 WebView2。程序未签名，Windows 可能提示发布者未知。可使用 PowerShell 的 `Get-FileHash` 核对 SHA-256。
+> 当前下载版本为 **1.2.1**，需要 WebView2。程序未签名，Windows 可能提示发布者未知。可使用 PowerShell 的 `Get-FileHash` 核对 SHA-256。
 
 ![在正文中逐条审阅建议，选择接受、忽略或换一个](docs/界面-1.2.0/润色.png)
 

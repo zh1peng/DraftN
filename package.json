@@ -1,6 +1,6 @@
 {
   "name": "draftn",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Draft[n] · 第 N 稿",
   "scripts": {
     "test": "vitest run",
